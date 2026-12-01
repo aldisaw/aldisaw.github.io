@@ -114,7 +114,7 @@
       var text = code ? code.innerText : pre.innerText;
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text).then(function () {
-          btn.textContent = 'Copied!';
+          btn.textContent = 'Copied';
           setTimeout(function () { btn.textContent = 'Copy'; }, 1800);
         });
       }
